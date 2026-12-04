@@ -75,7 +75,7 @@ Split episodes into scenes, search clips by what is in them, and run AI upscalin
 <tr>
 <td width="50%" valign="top" align="center">
   <br/>
-  <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-desktop.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge Android" /><br/>
+  <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-android.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge Android" /><br/>
   <strong>AMVerge Android</strong>
 
   Scene splitting and clip browsing on Android. Built natively in Kotlin for mobile editors on the go.
@@ -85,7 +85,7 @@ Split episodes into scenes, search clips by what is in them, and run AI upscalin
 </td>
 <td width="50%" valign="top" align="center">
   <br/>
-  <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-desktop.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge iOS" /><br/>
+  <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-ios.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge iOS" /><br/>
   <strong>AMVerge iOS</strong>
 
   Scene splitting and clip browsing on iPhone and iPad. Built natively in Swift for mobile editors on the go.
