@@ -2,15 +2,16 @@
 
 <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/banners/AMVerge-Team.gif" width="100%" alt="AMVerge Team" />
 
-### Open-source tools for AMV & video editors
+### Open-source tools for AMV and video editors
 
-Scene splitting, semantic scene search, and AI post-processing made effortless. Built by editors, for editors.
+Split episodes into scenes, search clips by what is in them, and run AI upscaling or depth passes without leaving your workflow.
 
 <br/>
 
-[![GitHub Org](https://img.shields.io/badge/org-AMVerge%20Team-22c55e?style=for-the-badge&logo=github&logoColor=white&labelColor=0d2818)](https://github.com/AMVerge-team)
-[![PyPI](https://img.shields.io/badge/pypi-amverge-22c55e?style=for-the-badge&logo=pypi&logoColor=white&labelColor=0d2818)](https://pypi.org/project/amverge/)
-[![Website](https://img.shields.io/badge/site-amverge.app-22c55e?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d2818)](https://amverge.app)
+[![Website](https://img.shields.io/badge/Website-amverge.app-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=111827)](https://amverge.app)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Server-16a34a?style=for-the-badge&logo=discord&logoColor=white&labelColor=111827)](https://discord.gg/bmXjTgsAaN)
+[![PyPI](https://img.shields.io/badge/PyPI-amverge-16a34a?style=for-the-badge&logo=pypi&logoColor=white&labelColor=111827)](https://pypi.org/project/amverge/)
+[![GitHub](https://img.shields.io/badge/GitHub-AMVerge--team-16a34a?style=for-the-badge&logo=github&logoColor=white&labelColor=111827)](https://github.com/AMVerge-team)
 
 </div>
 
@@ -21,80 +22,61 @@ Scene splitting, semantic scene search, and AI post-processing made effortless. 
 ## Projects
 
 </div>
-<br/>
+
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
+  <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-desktop.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge Desktop" />
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/moongetsu/AMVerge-Website/refs/heads/AMVergeV2/public/LogoAMVerge.png" width="48" style="border-radius: 4px; overflow: hidden;" />
-</p>
+  ### [AMVerge](https://github.com/AMVerge-team/AMVerge)
 
-### [AMVerge](https://github.com/AMVerge-team/AMVerge)
+  Desktop app for splitting episodes, browsing scenes, and exporting clips. Includes TransNetV2 detection, Scene Scout search, AI depth maps, upscaling, and direct send to AE, Premiere, Resolve, and CapCut.
 
-Desktop app for scene splitting, semantic scene search, clip organization, and video export for editors. `TransNetV2` detection, **Scene Scout** (SigLIP 2 semantic & visual search), AI depth maps & upscaling, scenepacks, and direct send to AE, Premiere, Resolve & CapCut. Tauri + React + Python.
-
-[![Release](https://img.shields.io/github/v/release/AMVerge-team/AMVerge?style=flat-square&label=latest&color=22c55e&labelColor=0d2818)](https://github.com/AMVerge-team/AMVerge/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/AMVerge-team/AMVerge/total?style=flat-square&label=downloads&color=16a34a&labelColor=0d2818)](https://github.com/AMVerge-team/AMVerge/releases)
-[![Stars](https://img.shields.io/github/stars/AMVerge-team/AMVerge?style=flat-square&color=22c55e&labelColor=0d2818)](https://github.com/AMVerge-team/AMVerge/stargazers)
-[![License](https://img.shields.io/badge/license-GPL--3.0-22c55e?style=flat-square&labelColor=0d2818)](https://github.com/AMVerge-team/AMVerge/blob/main/LICENSE)
-
+  [![Release](https://img.shields.io/github/v/release/AMVerge-team/AMVerge?style=flat-square&label=latest&color=16a34a&labelColor=111827)](https://github.com/AMVerge-team/AMVerge/releases/latest)
+  [![Downloads](https://img.shields.io/github/downloads/AMVerge-team/AMVerge/total?style=flat-square&label=downloads&color=16a34a&labelColor=111827)](https://github.com/AMVerge-team/AMVerge/releases)
+  [![Stars](https://img.shields.io/github/stars/AMVerge-team/AMVerge?style=flat-square&color=16a34a&labelColor=111827)](https://github.com/AMVerge-team/AMVerge/stargazers)
+  [![License](https://img.shields.io/badge/license-GPL--3.0-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge/blob/main/LICENSE)
 </td>
 <td width="50%" valign="top" align="center">
+  <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-cli.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge CLI" />
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="48" style="border-radius: 4px; overflow: hidden;" />
-</p>
+  ### [AMVerge CLI](https://github.com/AMVerge-team/AMVerge-CLI)
 
-### [AMVerge CLI](https://github.com/AMVerge-team/AMVerge-CLI)
+  Command-line tool and Python library (`import amverge`) powering the desktop app and extension. Handles scene detection, upscaling, frame interpolation, depth maps, deadframe removal, and batch pipelines.
 
-AMVerge Features as a CLI Tool and Python Library (`import amverge`). Full backend port with scene detection, AI upscaling, RIFE/Flowframes interpolation, Depth-Anything-V2 depth maps, deadframe removal, and chained pipelines.
-
-[![PyPI](https://img.shields.io/pypi/v/amverge?style=flat-square&label=pypi&color=22c55e&labelColor=0d2818)](https://pypi.org/project/amverge/)
-[![Python](https://img.shields.io/badge/python-3.11+-blue?style=flat-square&labelColor=0d2818)](https://github.com/AMVerge-team/AMVerge-CLI)
-[![License](https://img.shields.io/badge/license-GPL--3.0-22c55e?style=flat-square&labelColor=0d2818)](https://github.com/AMVerge-team/AMVerge-CLI/blob/main/LICENSE)
-
+  [![PyPI](https://img.shields.io/pypi/v/amverge?style=flat-square&label=pypi&color=16a34a&labelColor=111827)](https://pypi.org/project/amverge/)
+  [![Python](https://img.shields.io/badge/python-3.11+-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-CLI)
+  [![License](https://img.shields.io/badge/license-GPL--3.0-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-CLI/blob/main/LICENSE)
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
-<br/>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f310.png" width="48" style="border-radius: 4px; overflow: hidden;" />
-</p>
+  <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-extension.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge Extension" />
 
-### [AMVerge Website](https://github.com/AMVerge-team/AMVerge-Website)
+  ### [AMVerge Extension](https://github.com/AMVerge-team/AMVerge-Extension)
 
-Website and documentation site for AMVerge. Built with React 19, TypeScript, Vite 8, and MDX — featuring live release changelogs, download counters, FAQ, and feature walkthroughs.
+  After Effects panel (CC 2018 to 2026+). Detect scenes from a file or active layer, preview clips in a grid, sync with the desktop app, run optional depth maps or upscaling, and drop clips into your comp.
 
-[![Site](https://img.shields.io/badge/site-amverge.app-22c55e?style=flat-square&logo=vercel&logoColor=white&labelColor=0d2818)](https://amverge.app)
-[![Stack](https://img.shields.io/badge/stack-React%2019%20%2B%20Vite%208-61dafb?style=flat-square&labelColor=0d2818)](https://github.com/AMVerge-team/AMVerge-Website)
-[![License](https://img.shields.io/badge/license-GPL--3.0-22c55e?style=flat-square&labelColor=0d2818)](https://github.com/AMVerge-team/AMVerge-Website/blob/main/LICENSE)
-
+  [![Release](https://img.shields.io/github/v/release/AMVerge-team/AMVerge-Extension?style=flat-square&label=latest&color=16a34a&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-Extension/releases/latest)
+  [![After Effects](https://img.shields.io/badge/After%20Effects-2018--2026%2B-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-Extension)
+  [![License](https://img.shields.io/badge/license-MIT-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-Extension/blob/main/LICENSE)
 </td>
 <td width="50%" valign="top" align="center">
-<br/>
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-original.svg" width="48" style="border-radius: 4px; overflow: hidden;" />
-</p>
+  <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-website.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge Website" />
 
-### [AMVerge Extension](https://github.com/AMVerge-team/AMVerge-Extension)
+  ### [AMVerge Website](https://github.com/AMVerge-team/AMVerge-Website)
 
-AMVerge Features as an After Effects extension (CC 2018–2026+ on Windows). Detect scene cuts via Keyframe, Edge, or TransNetV2, preview clip thumbnails, and batch-import straight into your composition as auto-scaled layers.
+  Official website and documentation at `amverge.app`. Includes downloads, release changelogs, FAQ, and setup guides for desktop, CLI, and extension.
 
-[![Release](https://img.shields.io/github/v/release/AMVerge-team/AMVerge-Extension?style=flat-square&label=latest&color=22c55e&labelColor=0d2818)](https://github.com/AMVerge-team/AMVerge-Extension/releases/latest)
-[![After Effects](https://img.shields.io/badge/After%20Effects-CC%202018--2026%2B-9999ff?style=flat-square&labelColor=0d2818)](https://github.com/AMVerge-team/AMVerge-Extension)
-[![License](https://img.shields.io/badge/license-MIT-22c55e?style=flat-square&labelColor=0d2818)](https://github.com/AMVerge-team/AMVerge-Extension/blob/main/LICENSE)
-
+  [![Site](https://img.shields.io/badge/site-amverge.app-16a34a?style=flat-square&labelColor=111827)](https://amverge.app)
+  [![License](https://img.shields.io/badge/license-GPL--3.0-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-Website/blob/main/LICENSE)
 </td>
 </tr>
 </table>
 
 ---
 
-<br/>
-
-## CLI at a Glance
+## Quick CLI Example
 
 ```bash
 pip install amverge
@@ -106,36 +88,36 @@ amverge export episode.mp4 --scenes scenes.json --select 0,2,5-8
 amverge upscale episode.mp4 --method ml --model adore -s 2
 amverge interpolate episode.mp4 -f 2
 amverge depth episode.mp4
-amverge pipeline episode.mp4
 amverge merge clip1.mp4 clip2.mp4 --output out.mp4
 ```
 
-- **Scene detection**: TransNetV2 ML · keyframe · Canny edge
-- **Semantic search (Desktop)**: Scene Scout via SigLIP 2 text search & Flow visual matching
-- **AI upscaling**: ShuffleCUGAN (ML) · Anime4K (shaders) · ArtCNN (ONNX)
-- **Frame interpolation**: RIFE PyTorch (CUDA/CPU) · Flowframes
-- **Depth & cleanup**: Depth-Anything-V2 monocular depth maps · optical-flow deadframe removal · chained pipelines
-- **Smart cutting & export**: Lossless copy · smartcut · 15 codec profiles (NVENC/AMF/QSV/VAAPI) · 10 audio codecs · MP4/MOV/AVI
-- **Ecosystem & utilities**: Thumbnails · duplicate detection · metadata inspection · `import amverge` Python API · Discord RPC
+What the tools cover:
+- **Scene detection**: TransNetV2 AI, fast keyframe detection, and edge detection
+- **Scene search (Desktop)**: Find clips by text description or similar frames with Scene Scout
+- **Upscaling**: ShuffleCUGAN, Anime4K shaders, and ArtCNN
+- **Interpolation**: RIFE (CUDA/CPU) and Flowframes
+- **Depth and cleanup**: Depth-Anything-V2 depth maps and deadframe removal
+- **Cutting and export**: Lossless stream copy, smartcut, hardware encoders (NVENC/AMF/QSV/VAAPI), and MP4/MOV/AVI output
 
 ---
-<br/>
+
 <div align="center">
 
-## Languages & Frameworks
-<img src="https://skillicons.dev/icons?i=python,typescript,react,tauri,rust,vite,pytorch,nodejs,bash&theme=dark&perline=9" alt="Tech Stack" />
+## Built With
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,rust,react,tauri,vite,pytorch,nodejs,kotlin,swift&theme=dark&perline=11" alt="Tech Stack" />
 
 ## Team
 
 <table border="0" cellspacing="0" cellpadding="10">
   <tr>
     <td align="center" valign="top">
-      <img src="https://github.com/crptk.png" width="72" style="border-radius: 4px; overflow: hidden;" /><br/>
+      <img src="https://github.com/crptk.png" width="72" height="72" style="border-radius: 6px;" alt="Crptk" /><br/>
       <strong><a href="https://github.com/crptk">Crptk</a></strong><br/>
       Creator
     </td>
     <td align="center" valign="top">
-      <img src="https://github.com/Moongetsu.png" width="72" style="border-radius: 4px; overflow: hidden;" /><br/>
+      <img src="https://github.com/Moongetsu.png" width="72" height="72" style="border-radius: 6px;" alt="Moongetsu" /><br/>
       <strong><a href="https://github.com/Moongetsu">Moongetsu</a></strong><br/>
       Maintainer
     </td>
@@ -144,9 +126,9 @@ amverge merge clip1.mp4 clip2.mp4 --output out.mp4
 
 <br/>
 
-## Thank You
+## Contributors
 
-AMVerge wouldn't exist without you.
+Thanks to everyone who has helped build and improve AMVerge.
 
 <!-- CONTRIBUTORS-START -->
 
@@ -164,8 +146,6 @@ AMVerge wouldn't exist without you.
 
 <br/>
 
-&copy; 2026 AMVerge. All rights reserved.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0d2818,100:0d3320&height=100&section=footer" width="100%" />
+<sub>&copy; 2026 AMVerge. All rights reserved.</sub>
 
 </div>
