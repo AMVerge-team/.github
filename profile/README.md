@@ -32,10 +32,10 @@ Split episodes into scenes, search clips by what is in them, and run AI upscalin
 
   Desktop app for splitting episodes, browsing scenes, and exporting clips. Includes TransNetV2 detection, Scene Scout search, AI depth maps, upscaling, and direct send to AE, Premiere, Resolve, and CapCut.
 
-  [![Release](https://img.shields.io/github/v/release/AMVerge-team/AMVerge?style=flat-square&label=latest&color=16a34a&labelColor=111827)](https://github.com/AMVerge-team/AMVerge/releases/latest)
-  [![Downloads](https://img.shields.io/github/downloads/AMVerge-team/AMVerge/total?style=flat-square&label=downloads&color=16a34a&labelColor=111827)](https://github.com/AMVerge-team/AMVerge/releases)
-  [![Stars](https://img.shields.io/github/stars/AMVerge-team/AMVerge?style=flat-square&color=16a34a&labelColor=111827)](https://github.com/AMVerge-team/AMVerge/stargazers)
-  [![License](https://img.shields.io/badge/license-GPL--3.0-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge/blob/main/LICENSE)
+  [![Release](https://img.shields.io/github/v/release/AMVerge-team/AMVerge?style=flat-square&label=Latest&color=16a34a&labelColor=111827)](https://github.com/AMVerge-team/AMVerge/releases/latest)
+  [![Downloads](https://img.shields.io/github/downloads/AMVerge-team/AMVerge/total?style=flat-square&label=Downloads&color=16a34a&labelColor=111827)](https://github.com/AMVerge-team/AMVerge/releases)
+  [![Stars](https://img.shields.io/github/stars/AMVerge-team/AMVerge?style=flat-square&label=Stars&color=16a34a&labelColor=111827)](https://github.com/AMVerge-team/AMVerge/stargazers)
+  [![License](https://img.shields.io/badge/License-GPL--3.0-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge/blob/main/LICENSE)
 </td>
 <td width="50%" valign="top" align="center">
   <br/>
@@ -44,9 +44,9 @@ Split episodes into scenes, search clips by what is in them, and run AI upscalin
 
   Command-line tool and Python library (`import amverge`) powering the desktop app and extension. Handles scene detection, upscaling, frame interpolation, depth maps, deadframe removal, and batch pipelines.
 
-  [![PyPI](https://img.shields.io/pypi/v/amverge?style=flat-square&label=pypi&color=16a34a&labelColor=111827)](https://pypi.org/project/amverge/)
-  [![Python](https://img.shields.io/badge/python-3.11+-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-CLI)
-  [![License](https://img.shields.io/badge/license-GPL--3.0-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-CLI/blob/main/LICENSE)
+  [![PyPI](https://img.shields.io/pypi/v/amverge?style=flat-square&label=PyPI&color=16a34a&labelColor=111827)](https://pypi.org/project/amverge/)
+  [![Python](https://img.shields.io/badge/Python-3.11+-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-CLI)
+  [![License](https://img.shields.io/badge/License-GPL--3.0-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-CLI/blob/main/LICENSE)
 </td>
 </tr>
 <tr>
@@ -57,9 +57,9 @@ Split episodes into scenes, search clips by what is in them, and run AI upscalin
 
   After Effects panel (CC 2018 to 2026+). Detect scenes, preview clips in a grid, sync with the desktop app, run depth maps or upscaling, and import to your comp.
 
-  [![Release](https://img.shields.io/github/v/release/AMVerge-team/AMVerge-Extension?style=flat-square&label=latest&color=16a34a&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-Extension/releases/latest)
+  [![Release](https://img.shields.io/github/v/release/AMVerge-team/AMVerge-Extension?style=flat-square&label=Latest&color=16a34a&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-Extension/releases/latest)
   [![After Effects](https://img.shields.io/badge/After%20Effects-2018--2026%2B-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-Extension)
-  [![License](https://img.shields.io/badge/license-MIT-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-Extension/blob/main/LICENSE)
+  [![License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-Extension/blob/main/LICENSE)
 </td>
 <td width="50%" valign="top" align="center">
   <br/>
@@ -68,30 +68,30 @@ Split episodes into scenes, search clips by what is in them, and run AI upscalin
 
   Official website and documentation at `amverge.app`. Includes downloads, release changelogs, FAQ, and setup guides for desktop, CLI, and extension.
 
-  [![Site](https://img.shields.io/badge/site-amverge.app-16a34a?style=flat-square&labelColor=111827)](https://amverge.app)
-  [![License](https://img.shields.io/badge/license-GPL--3.0-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-Website/blob/main/LICENSE)
+  [![Site](https://img.shields.io/badge/Site-amverge.app-16a34a?style=flat-square&labelColor=111827)](https://amverge.app)
+  [![License](https://img.shields.io/badge/License-GPL--3.0-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-Website/blob/main/LICENSE)
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
   <br/>
-  <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-android.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge Android" /><br/>
+  <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-android-v2.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge Android" /><br/>
   <strong>AMVerge Android</strong>
 
   Scene splitting and clip browsing on Android. Built natively in Kotlin for mobile editors on the go.
 
-  ![Status](https://img.shields.io/badge/status-coming%20soon-d97706?style=flat-square&labelColor=111827)
-  ![Stack](https://img.shields.io/badge/kotlin-android-16a34a?style=flat-square&labelColor=111827)
+  ![Status](https://img.shields.io/badge/Status-Coming%20Soon-d97706?style=flat-square&labelColor=111827)
+  ![Stack](https://img.shields.io/badge/Kotlin-Android-16a34a?style=flat-square&labelColor=111827)
 </td>
 <td width="50%" valign="top" align="center">
   <br/>
-  <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-ios.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge iOS" /><br/>
+  <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-ios-v2.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge iOS" /><br/>
   <strong>AMVerge iOS</strong>
 
   Scene splitting and clip browsing on iPhone and iPad. Built natively in Swift for mobile editors on the go.
 
-  ![Status](https://img.shields.io/badge/status-coming%20soon-d97706?style=flat-square&labelColor=111827)
-  ![Stack](https://img.shields.io/badge/swift-ios-16a34a?style=flat-square&labelColor=111827)
+  ![Status](https://img.shields.io/badge/Status-Coming%20Soon-d97706?style=flat-square&labelColor=111827)
+  ![Stack](https://img.shields.io/badge/Swift-iOS-16a34a?style=flat-square&labelColor=111827)
 </td>
 </tr>
 </table>
