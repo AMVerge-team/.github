@@ -26,9 +26,9 @@ Split episodes into scenes, search clips by what is in them, and run AI upscalin
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-  <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-desktop.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge Desktop" />
-
-  ### [AMVerge](https://github.com/AMVerge-team/AMVerge)
+  <br/>
+  <a href="https://github.com/AMVerge-team/AMVerge"><img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-desktop.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge Desktop" /></a><br/>
+  <strong><a href="https://github.com/AMVerge-team/AMVerge">AMVerge</a></strong>
 
   Desktop app for splitting episodes, browsing scenes, and exporting clips. Includes TransNetV2 detection, Scene Scout search, AI depth maps, upscaling, and direct send to AE, Premiere, Resolve, and CapCut.
 
@@ -38,9 +38,9 @@ Split episodes into scenes, search clips by what is in them, and run AI upscalin
   [![License](https://img.shields.io/badge/license-GPL--3.0-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge/blob/main/LICENSE)
 </td>
 <td width="50%" valign="top" align="center">
-  <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-cli.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge CLI" />
-
-  ### [AMVerge CLI](https://github.com/AMVerge-team/AMVerge-CLI)
+  <br/>
+  <a href="https://github.com/AMVerge-team/AMVerge-CLI"><img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-cli.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge CLI" /></a><br/>
+  <strong><a href="https://github.com/AMVerge-team/AMVerge-CLI">AMVerge CLI</a></strong>
 
   Command-line tool and Python library (`import amverge`) powering the desktop app and extension. Handles scene detection, upscaling, frame interpolation, depth maps, deadframe removal, and batch pipelines.
 
@@ -51,9 +51,9 @@ Split episodes into scenes, search clips by what is in them, and run AI upscalin
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
-  <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-extension.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge Extension" />
-
-  ### [AMVerge Extension](https://github.com/AMVerge-team/AMVerge-Extension)
+  <br/>
+  <a href="https://github.com/AMVerge-team/AMVerge-Extension"><img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-extension.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge Extension" /></a><br/>
+  <strong><a href="https://github.com/AMVerge-team/AMVerge-Extension">AMVerge Extension</a></strong>
 
   After Effects panel (CC 2018 to 2026+). Detect scenes, preview clips in a grid, sync with the desktop app, run depth maps or upscaling, and import to your comp.
 
@@ -62,9 +62,9 @@ Split episodes into scenes, search clips by what is in them, and run AI upscalin
   [![License](https://img.shields.io/badge/license-MIT-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-Extension/blob/main/LICENSE)
 </td>
 <td width="50%" valign="top" align="center">
-  <img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-website.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge Website" />
-
-  ### [AMVerge Website](https://github.com/AMVerge-team/AMVerge-Website)
+  <br/>
+  <a href="https://github.com/AMVerge-team/AMVerge-Website"><img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-website.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge Website" /></a><br/>
+  <strong><a href="https://github.com/AMVerge-team/AMVerge-Website">AMVerge Website</a></strong>
 
   Official website and documentation at `amverge.app`. Includes downloads, release changelogs, FAQ, and setup guides for desktop, CLI, and extension.
 
