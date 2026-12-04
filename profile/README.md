@@ -55,7 +55,7 @@ Split episodes into scenes, search clips by what is in them, and run AI upscalin
 
   ### [AMVerge Extension](https://github.com/AMVerge-team/AMVerge-Extension)
 
-  After Effects panel (CC 2018 to 2026+). Detect scenes from a file or active layer, preview clips in a grid, sync with the desktop app, run optional depth maps or upscaling, and drop clips into your comp.
+  After Effects panel (CC 2018 to 2026+). Detect scenes, preview clips in a grid, sync with the desktop app, run depth maps or upscaling, and import to your comp.
 
   [![Release](https://img.shields.io/github/v/release/AMVerge-team/AMVerge-Extension?style=flat-square&label=latest&color=16a34a&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-Extension/releases/latest)
   [![After Effects](https://img.shields.io/badge/After%20Effects-2018--2026%2B-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-Extension)
