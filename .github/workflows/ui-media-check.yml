@@ -19,6 +19,10 @@ jobs:
             // Skip bot PRs (e.g., Dependabot, Crowdin)
             if (pr.user && pr.user.type === "Bot") return;
 
+            // Skip whitelisted core maintainers
+            const whitelist = ["moongetsu", "mark-shun"];
+            if (pr.user && whitelist.includes(pr.user.login.toLowerCase())) return;
+
             const files = await github.paginate(github.rest.pulls.listFiles, {
               owner: context.repo.owner,
               repo: context.repo.repo,
