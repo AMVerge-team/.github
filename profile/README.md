@@ -9,6 +9,8 @@ Split episodes into scenes, search clips by what is in them, and run AI upscalin
 <br/>
 
 [![Website](https://img.shields.io/badge/Website-amverge.app-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=111827)](https://amverge.app)
+[![Blog](https://img.shields.io/badge/Blog-amverge.app%2Fblog-16a34a?style=for-the-badge&labelColor=111827)](https://amverge.app/blog)
+[![2026 Rewind](https://img.shields.io/badge/Rewind-2026-16a34a?style=for-the-badge&labelColor=111827)](https://amverge.app/2026)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Server-16a34a?style=for-the-badge&logo=discord&logoColor=white&labelColor=111827)](https://discord.gg/bmXjTgsAaN)
 [![PyPI](https://img.shields.io/badge/PyPI-amverge-16a34a?style=for-the-badge&logo=pypi&logoColor=white&labelColor=111827)](https://pypi.org/project/amverge/)
 [![GitHub](https://img.shields.io/badge/GitHub-AMVerge--team-16a34a?style=for-the-badge&logo=github&logoColor=white&labelColor=111827)](https://github.com/AMVerge-team)
@@ -66,7 +68,7 @@ Split episodes into scenes, search clips by what is in them, and run AI upscalin
   <a href="https://github.com/AMVerge-team/AMVerge-Website"><img src="https://raw.githubusercontent.com/AMVerge-team/.github/main/assets/icons/amverge-website.png" width="48" height="48" style="border-radius: 8px; overflow: hidden;" alt="AMVerge Website" /></a><br/>
   <strong><a href="https://github.com/AMVerge-team/AMVerge-Website">AMVerge Website</a></strong>
 
-  Official website and documentation at `amverge.app`. Includes downloads, release changelogs, FAQ, and setup guides for desktop, CLI, and extension.
+  Official website and documentation at `amverge.app`. Includes downloads, release changelogs, official `/blog`, `/2026` Rewind, community `/translate` portal, FAQ, and setup guides.
 
   [![Site](https://img.shields.io/badge/Site-amverge.app-16a34a?style=flat-square&labelColor=111827)](https://amverge.app)
   [![License](https://img.shields.io/badge/License-GPL--3.0-16a34a?style=flat-square&labelColor=111827)](https://github.com/AMVerge-team/AMVerge-Website/blob/main/LICENSE)
@@ -107,9 +109,9 @@ pip install amverge
 ```bash
 amverge detect episode.mp4 --method transnet
 amverge export episode.mp4 --scenes scenes.json --select 0,2,5-8
-amverge upscale episode.mp4 --method ml --model adore -s 2
+amverge upscale episode.mp4 --method ml -s 2
 amverge interpolate episode.mp4 -f 2
-amverge depth episode.mp4
+amverge depth-map episode.mp4
 amverge merge clip1.mp4 clip2.mp4 --output out.mp4
 ```
 
@@ -136,12 +138,12 @@ What the tools cover:
     <td align="center" valign="top">
       <img src="https://github.com/crptk.png" width="72" height="72" style="border-radius: 6px;" alt="Crptk" /><br/>
       <strong><a href="https://github.com/crptk">Crptk</a></strong><br/>
-      Creator
+      Founder
     </td>
     <td align="center" valign="top">
       <img src="https://github.com/Moongetsu.png" width="72" height="72" style="border-radius: 6px;" alt="Moongetsu" /><br/>
       <strong><a href="https://github.com/Moongetsu">Moongetsu</a></strong><br/>
-      Maintainer
+      Owner &amp; Lead Dev
     </td>
   </tr>
 </table>
