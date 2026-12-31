@@ -170,6 +170,6 @@ Thanks to everyone who has helped build and improve AMVerge.
 
 <br/>
 
-<sub>&copy; 2026 AMVerge. All rights reserved.</sub>
+<sub>&copy; 2026-2027 AMVerge. All rights reserved.</sub>
 
 </div>
