@@ -158,11 +158,16 @@ Thanks to everyone who has helped build and improve AMVerge.
 
 <table align="center">
   <tr>
+    <td><a href="https://github.com/Mark-Shun"><img src="https://avatars.githubusercontent.com/u/57092443?v=4&s=64" width="64" style="border-radius: 4px;" loading="lazy" alt="Mark-Shun" /><br/><sub>Mark-Shun</sub></a></td>
     <td><a href="https://github.com/NetsumaInfo"><img src="https://avatars.githubusercontent.com/u/125161702?v=4&s=64" width="64" style="border-radius: 4px;" loading="lazy" alt="NetsumaInfo" /><br/><sub>NetsumaInfo</sub></a></td>
     <td><a href="https://github.com/ligatima"><img src="https://avatars.githubusercontent.com/u/280236744?v=4&s=64" width="64" style="border-radius: 4px;" loading="lazy" alt="ligatima" /><br/><sub>ligatima</sub></a></td>
-    <td><a href="https://github.com/Mark-Shun"><img src="https://avatars.githubusercontent.com/u/57092443?v=4&s=64" width="64" style="border-radius: 4px;" loading="lazy" alt="Mark-Shun" /><br/><sub>Mark-Shun</sub></a></td>
-    <td><a href="https://github.com/TOSINIRL"><img src="https://avatars.githubusercontent.com/u/247466584?v=4&s=64" width="64" style="border-radius: 4px;" loading="lazy" alt="TOSINIRL" /><br/><sub>TOSINIRL</sub></a></td>
+    <td><a href="https://github.com/Zhiruosama"><img src="https://avatars.githubusercontent.com/u/153362509?v=4&s=64" width="64" style="border-radius: 4px;" loading="lazy" alt="Zhiruosama" /><br/><sub>Zhiruosama</sub></a></td>
     <td><a href="https://github.com/nuruodo"><img src="https://avatars.githubusercontent.com/u/158218912?v=4&s=64" width="64" style="border-radius: 4px;" loading="lazy" alt="nuruodo" /><br/><sub>nuruodo</sub></a></td>
+    <td><a href="https://github.com/4firas"><img src="https://avatars.githubusercontent.com/u/92300520?v=4&s=64" width="64" style="border-radius: 4px;" loading="lazy" alt="4firas" /><br/><sub>4firas</sub></a></td>
+    <td><a href="https://github.com/TOSINIRL"><img src="https://avatars.githubusercontent.com/u/247466584?v=4&s=64" width="64" style="border-radius: 4px;" loading="lazy" alt="TOSINIRL" /><br/><sub>TOSINIRL</sub></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Vivegass"><img src="https://avatars.githubusercontent.com/u/133249509?v=4&s=64" width="64" style="border-radius: 4px;" loading="lazy" alt="Vivegass" /><br/><sub>Vivegass</sub></a></td>
   </tr>
 </table>
 
